@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Johan Picado Photography - Natural Light Photography in Costa Rica</title>
+    
+    <!-- Fuentes elegantes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Swiper para slider profesional -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/icons/favicon.ico">
+    
+    <style>
+        /* Smooth preloader */
+        .page-loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #FFFFFF;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+        
+        .loader-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: #6B7C8F;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Preloader sutil -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-text">Johan Picado</div>
+    </div>
+
+    <!-- Header elegante y minimalista -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1 class="logo-title">Johan Picado</h1>
+                <p class="logo-subtitle">Photography</p>
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#packages" class="nav-link">Packages</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="es">ES</button>
+                    <span class="lang-separator">|</span>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+            </nav>
+            
+            <!-- Menú móvil minimalista -->
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section con Slider de 2 imágenes y 2 videos -->
+    <section id="home" class="hero">
+        <!-- Swiper Container -->
+        <div class="swiper hero-swiper">
+            <div class="swiper-wrapper">
+                <!-- Slide 1: Imagen 1 -->
+                <div class="swiper-slide hero-slide">
+                    <div class="content-type">Fotografía</div>
+                    <div class="hero-media" style="background-image: url('images/hero/hero-image-1.jpg');"></div>
+                    <div class="hero-overlay"></div>
+                </div>
+                
+                <!-- Slide 2: Video 1 -->
+                <div class="swiper-slide hero-slide">
+                    <div class="content-type">Video</div>
+                    <video class="hero-video" loop muted playsinline preload="metadata">
+                        <source src="videos/hero-video-1.mp4" type="video/mp4">
+                        Tu navegador no soporta videos HTML5.
+                    </video>
+                    <div class="video-controls">
+                        <button class="video-btn play-pause-btn">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </button>
+                        <button class="video-btn mute-btn">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="hero-overlay"></div>
+                </div>
+                
+                <!-- Slide 3: Imagen 2 -->
+                <div class="swiper-slide hero-slide">
+                    <div class="content-type">Fotografía</div>
+                    <div class="hero-media" style="background-image: url('images/hero/hero-image-2.jpg');"></div>
+                    <div class="hero-overlay"></div>
+                </div>
+                
+                <!-- Slide 4: Video 2 -->
+                <div class="swiper-slide hero-slide">
+                    <div class="content-type">Video</div>
+                    <video class="hero-video" loop muted playsinline preload="metadata">
+                        <source src="videos/hero-video-2.mp4" type="video/mp4">
+                        Tu navegador no soporta videos HTML5.
+                    </video>
+                    <div class="video-controls">
+                        <button class="video-btn play-pause-btn">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </button>
+                        <button class="video-btn mute-btn">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="hero-overlay"></div>
+                </div>
+            </div>
+            
+            <!-- Controles del slider -->
+            <div class="swiper-button-next hero-next"></div>
+            <div class="swiper-button-prev hero-prev"></div>
+            <div class="swiper-pagination hero-pagination"></div>
+            
+            <!-- Auto-play toggle -->
+            <div class="autoplay-control">
+                <button class="autoplay-btn" aria-label="Toggle autoplay">
+                    <svg class="play-icon" width="20" height="20" viewBox="0 0 24 24">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                    <svg class="pause-icon" width="20" height="20" viewBox="0 0 24 24" style="display: none;">
+                        <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Contenido del hero (sobrepuesto) -->
+        <div class="hero-content">
+            <h2 class="hero-title" data-es="Fotografía con luz natural" data-en="Natural light photography">Fotografía con luz natural</h2>
+            <p class="hero-subtitle" data-es="en Costa Rica" data-en="in Costa Rica">en Costa Rica</p>
+            <a href="#portfolio" class="btn btn-primary" data-es="Ver portafolio" data-en="View portfolio">
+                Ver portafolio
+            </a>
+        </div>
+        
+        <div class="scroll-indicator">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section portfolio">
+        <div class="container">
+            <h2 class="section-title" data-es="Portafolio" data-en="Portfolio">Portafolio</h2>
+            <p class="section-subtitle" data-es="Un vistazo a mi trabajo" data-en="A glimpse of my work">
+                Un vistazo a mi trabajo
+            </p>
+            
+            <div class="portfolio-grid">
+                <!-- Imágenes 1-6 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-image" data-src="images/portfolio/image-1.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Retrato" data-en="Portrait">Retrato</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image" data-src="images/portfolio/image-2.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Lifestyle" data-en="Lifestyle">Lifestyle</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image" data-src="images/portfolio/image-3.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Bodas" data-en="Weddings">Bodas</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image" data-src="images/portfolio/image-4.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Hoteles" data-en="Hotels">Hoteles</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image" data-src="images/portfolio/image-5.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Naturaleza" data-en="Nature">Naturaleza</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image" data-src="images/portfolio/image-6.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Viajes" data-en="Travel">Viajes</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Imágenes 7-12 (ocultas inicialmente) -->
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-7.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Retrato" data-en="Portrait">Retrato</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-8.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Lifestyle" data-en="Lifestyle">Lifestyle</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-9.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Bodas" data-en="Weddings">Bodas</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-10.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Hoteles" data-en="Hotels">Hoteles</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-11.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Naturaleza" data-en="Nature">Naturaleza</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-12.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Viajes" data-en="Travel">Viajes</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Imágenes 13-18 (ocultas inicialmente) -->
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-13.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Retrato" data-en="Portrait">Retrato</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-14.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Lifestyle" data-en="Lifestyle">Lifestyle</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-15.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Bodas" data-en="Weddings">Bodas</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-16.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Hoteles" data-en="Hotels">Hoteles</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-17.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Naturaleza" data-en="Nature">Naturaleza</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-18.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Viajes" data-en="Travel">Viajes</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Imágenes 19-24 (ocultas inicialmente) -->
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-19.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Retrato" data-en="Portrait">Retrato</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-20.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Lifestyle" data-en="Lifestyle">Lifestyle</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-21.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Bodas" data-en="Weddings">Bodas</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-22.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Hoteles" data-en="Hotels">Hoteles</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-23.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Naturaleza" data-en="Nature">Naturaleza</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item hidden">
+                    <div class="portfolio-image" data-src="images/portfolio/image-24.png">
+                        <div class="portfolio-overlay">
+                            <h3 data-es="Viajes" data-en="Travel">Viajes</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Botón para cargar más imágenes -->
+            <div class="load-more-container">
+                <button class="btn btn-outline" id="loadMoreBtn" data-es="Ver más" data-en="View more">
+                    Ver más
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal para imágenes en grande -->
+    <div class="image-modal" id="imageModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-image-container">
+                <img src="" alt="" class="modal-image" id="modalImage">
+                <div class="image-loading">
+                    <div class="loading-spinner"></div>
+                </div>
+            </div>
+            <div class="modal-nav">
+                <button class="modal-prev">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 18l-6-6 6-6"/>
+                    </svg>
+                </button>
+                <button class="modal-next">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18l6-6-6-6"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-info">
+                <h3 id="modalTitle"></h3>
+                <p id="modalDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <h2 class="section-title" data-es="Servicios" data-en="Services">Servicios</h2>
+            <p class="section-subtitle" data-es="Especializado en fotografía con luz natural" data-en="Specialized in natural light photography">
+                Especializado en fotografía con luz natural
+            </p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3 data-es="Retrato & Lifestyle" data-en="Portrait & Lifestyle">Retrato & Lifestyle</h3>
+                    <p data-es="Sesiones personales y familiares que capturan momentos auténticos." data-en="Personal and family sessions capturing authentic moments.">
+                        Sesiones personales y familiares que capturan momentos auténticos.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <h3 data-es="Hoteles & Hospitalidad" data-en="Hotel & Hospitality">Hoteles & Hospitalidad</h3>
+                    <p data-es="Fotografía profesional para hoteles y negocios de turismo." data-en="Professional photography for hotels and tourism businesses.">
+                        Fotografía profesional para hoteles y negocios de turismo.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <h3 data-es="Bodas & Eventos" data-en="Weddings & Events">Bodas & Eventos</h3>
+                    <p data-es="Cobertura completa de bodas y eventos especiales." data-en="Complete coverage of weddings and special events.">
+                        Cobertura completa de bodas y eventos especiales.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <h3 data-es="Sesiones en locación" data-en="On-location Shoots">Sesiones en locación</h3>
+                    <p data-es="Trabajamos en tu lugar preferido en toda Costa Rica." data-en="We work at your preferred location throughout Costa Rica.">
+                        Trabajamos en tu lugar preferido en toda Costa Rica.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="section packages">
+        <div class="container">
+            <h2 class="section-title" data-es="Paquetes" data-en="Packages">Paquetes</h2>
+            <p class="section-subtitle" data-es="Opciones flexibles para cada necesidad" data-en="Flexible options for every need">
+                Opciones flexibles para cada necesidad
+            </p>
+            
+            <div class="packages-container">
+                <div class="packages-slider">
+                    <div class="package-card">
+                        <div class="package-header">
+                            <h3 data-es="Básico" data-en="Basic">Básico</h3>
+                            <div class="package-price">
+                                <span data-es="Desde" data-en="From">Desde</span>
+                                <span class="price">$299</span>
+                            </div>
+                        </div>
+                        <ul class="package-features">
+                            <li data-es="1 hora de sesión" data-en="1 hour session">1 hora de sesión</li>
+                            <li data-es="15 fotos editadas" data-en="15 edited photos">15 fotos editadas</li>
+                            <li data-es="Entrega digital" data-en="Digital delivery">Entrega digital</li>
+                            <li data-es="Solo locación simple" data-en="Simple location only">Solo locación simple</li>
+                        </ul>
+                        <button class="btn btn-outline open-calendar" data-package="basic" data-es="Reservar ahora" data-en="Book now">
+                            Reservar ahora
+                        </button>
+                    </div>
+                    
+                    <div class="package-card highlighted">
+                        <div class="package-badge" data-es="Popular" data-en="Popular">Popular</div>
+                        <div class="package-header">
+                            <h3 data-es="Estándar" data-en="Standard">Estándar</h3>
+                            <div class="package-price">
+                                <span data-es="Desde" data-en="From">Desde</span>
+                                <span class="price">$499</span>
+                            </div>
+                        </div>
+                        <ul class="package-features">
+                            <li data-es="2-3 horas de sesión" data-en="2-3 hour session">2-3 horas de sesión</li>
+                            <li data-es="30 fotos editadas" data-en="30 edited photos">30 fotos editadas</li>
+                            <li data-es="Todas las fotos en baja resolución" data-en="All photos in low resolution">Todas las fotos en baja resolución</li>
+                            <li data-es="Hasta 2 locaciones" data-en="Up to 2 locations">Hasta 2 locaciones</li>
+                            <li data-es="Guía de poses incluida" data-en="Pose guide included">Guía de poses incluida</li>
+                        </ul>
+                        <button class="btn btn-primary open-calendar" data-package="standard" data-es="Reservar ahora" data-en="Book now">
+                            Reservar ahora
+                        </button>
+                    </div>
+                    
+                    <div class="package-card">
+                        <div class="package-header">
+                            <h3 data-es="Premium" data-en="Premium">Premium</h3>
+                            <div class="package-price">
+                                <span data-es="Desde" data-en="From">Desde</span>
+                                <span class="price">$899</span>
+                            </div>
+                        </div>
+                        <ul class="package-features">
+                            <li data-es="Sesión completa (4+ horas)" data-en="Full session (4+ hours)">Sesión completa (4+ horas)</li>
+                            <li data-es="50+ fotos editadas" data-en="50+ edited photos">50+ fotos editadas</li>
+                            <li data-es="Todas las fotos en alta resolución" data-en="All photos in high resolution">Todas las fotos en alta resolución</li>
+                            <li data-es="Múltiples locaciones" data-en="Multiple locations">Múltiples locaciones</li>
+                            <li data-es="Entrega premium" data-en="Premium delivery">Entrega premium</li>
+                            <li data-es="Personalizado para hoteles" data-en="Custom for hotels">Personalizado para hoteles</li>
+                        </ul>
+                        <button class="btn btn-outline open-calendar" data-package="premium" data-es="Personalizar" data-en="Customize">
+                            Personalizar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendario de reservas -->
+    <div class="booking-overlay" id="bookingOverlay">
+        <div class="booking-modal">
+            <div class="booking-header">
+                <h3 data-es="Seleccionar fecha" data-en="Select date">Seleccionar fecha</h3>
+                <button class="booking-close">&times;</button>
+            </div>
+            <div class="booking-calendar" id="bookingCalendar">
+                <!-- Calendario generado por JS -->
+            </div>
+            <div class="booking-time">
+                <h4 data-es="Horarios disponibles" data-en="Available times">Horarios disponibles</h4>
+                <div class="time-slots" id="timeSlots">
+                    <!-- Generado por JS -->
+                </div>
+            </div>
+            <button class="btn btn-primary" id="confirmBooking" data-es="Confirmar reserva" data-en="Confirm booking">
+                Confirmar reserva
+            </button>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="profile-image" style="background-image: url('images/about/johan-profile.jpg');"></div>
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title" data-es="Sobre mí" data-en="About me">Sobre mí</h2>
+                    <p data-es="Soy Johan Picado Guzman, fotógrafo profesional especializado en capturar la belleza natural de Costa Rica a través de la luz natural. Mi enfoque es crear imágenes auténticas y emotivas que cuenten historias reales." data-en="I'm Johan Picado Guzman, a professional photographer specialized in capturing the natural beauty of Costa Rica through natural light. My focus is to create authentic and emotional images that tell real stories.">
+                        Soy Johan Picado Guzman, fotógrafo profesional especializado en capturar la belleza natural de Costa Rica a través de la luz natural. Mi enfoque es crear imágenes auténticas y emotivas que cuenten historias reales.
+                    </p>
+                    <p data-es="Con años de experiencia trabajando con hoteles, turismo y clientes internacionales, entiendo la importancia de crear contenido visual que conecte emocionalmente y promueva la esencia única de cada lugar y persona." data-en="With years of experience working with hotels, tourism and international clients, I understand the importance of creating visual content that emotionally connects and promotes the unique essence of each place and person.">
+                        Con años de experiencia trabajando con hoteles, turismo y clientes internacionales, entiendo la importancia de crear contenido visual que conecte emocionalmente y promueva la esencia única de cada lugar y persona.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title" data-es="Contacto" data-en="Contact">Contacto</h2>
+            <p class="section-subtitle" data-es="Hablemos sobre tu proyecto" data-en="Let's talk about your project">
+                Hablemos sobre tu proyecto
+            </p>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3 data-es="Email" data-en="Email">Email</h3>
+                        <a href="mailto:Johan222213@gmail.com" class="contact-link">Johan222213@gmail.com</a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h3 data-es="WhatsApp" data-en="WhatsApp">WhatsApp</h3>
+                        <a href="https://wa.me/50672642968" class="contact-link">+506 7264 2968</a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h3 data-es="Ubicación" data-en="Location">Ubicación</h3>
+                        <p data-es="Costa Rica" data-en="Costa Rica">Costa Rica</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h3 data-es="Disponibilidad" data-en="Availability">Disponibilidad</h3>
+                        <p data-es="Lun - Vie: 9am - 6pm" data-en="Mon - Fri: 9am - 6pm">Lun - Vie: 9am - 6pm</p>
+                        <p data-es="Fines de semana bajo reserva" data-en="Weekends by appointment">Fines de semana bajo reserva</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required 
+                                   data-es-placeholder="Nombre completo" 
+                                   data-en-placeholder="Full name"
+                                   placeholder="Nombre completo">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required 
+                                   data-es-placeholder="Email" 
+                                   data-en-placeholder="Email"
+                                   placeholder="Email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required 
+                                      data-es-placeholder="Cuéntame sobre tu proyecto..." 
+                                      data-en-placeholder="Tell me about your project..."
+                                      placeholder="Cuéntame sobre tu proyecto..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block" 
+                                data-es="Enviar mensaje por WhatsApp" 
+                                data-en="Send message via WhatsApp">
+                            Enviar mensaje por WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Johan Picado</h3>
+                    <p data-es="Fotografía con luz natural" data-en="Natural light photography">Fotografía con luz natural</p>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#home" data-es="Inicio" data-en="Home">Inicio</a>
+                    <a href="#portfolio" data-es="Portafolio" data-en="Portfolio">Portafolio</a>
+                    <a href="#contact" data-es="Contacto" data-en="Contact">Contacto</a>
+                </div>
+                
+                <div class="footer-language">
+                    <button class="lang-btn" data-lang="es">ES</button>
+                    <span>|</span>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Johan Picado Guzman. <span data-es="Todos los derechos reservados." data-en="All rights reserved.">Todos los derechos reservados.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/50672642968" class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+        <svg class="whatsapp-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8 3.7 5.6 14.3 18 17.6 21.8 3.2 3.7 6.5 4.2 12 1.4 32.6-16.3 54-29.1 75.5-66 5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+        </svg>
+        <span class="whatsapp-tooltip" data-es="¡Contáctame!" data-en="Contact me!">¡Contáctame!</span>
+    </a>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
